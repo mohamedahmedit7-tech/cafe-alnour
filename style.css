@@ -169,3 +169,29 @@
   transform: translateY(-2px);
   box-shadow: 0 6px 14px rgba(74, 44, 26, 0.15);
 }
+.category li {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 12px;
+}
+
+.category li div {
+  text-align: right;
+}
+
+.category li b {
+  display: block;
+}
+
+.category li small {
+  display: block !important;
+  font-size: 0.8rem !important;
+  color: #8a6a55;
+  margin-top: 4px;
+}
+
+.category li span {
+  white-space: nowrap;
+}
