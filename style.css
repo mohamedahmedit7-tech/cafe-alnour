@@ -438,3 +438,52 @@
   font-weight: 300;
   opacity: 0.8;
 }
+.lux-content h1 {
+  color: #f3e9dc !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+
+.lux-nav {
+  background: transparent !important;
+  flex-direction: row !important;
+}
+
+.lux-logo {
+  white-space: nowrap;
+}
+
+.lux-nav div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.lux-nav a {
+  background: transparent !important;
+  padding: 6px 4px !important;
+  margin-left: 14px !important;
+  border-radius: 0 !important;
+  border-bottom: 1px solid transparent;
+}
+
+.lux-nav a:hover {
+  border-bottom: 1px solid #d4af37;
+}
+
+.lux-content p {
+  color: inherit;
+}
+
+.lux-eyebrow {
+  color: #d4af37 !important;
+}
+
+.lux-btn {
+  background: transparent !important;
+  color: #d4af37 !important;
+}
+
+.lux-btn:hover {
+  background: #d4af37 !important;
+  color: #14100d !important;
+}
