@@ -43,5 +43,20 @@
       <li><div><b>Pistachio Croissant</b><small>Buttery, filled with pistachio cream</small></div> <span>95 EGP</span></li>
     </ul>
   </section>
+  <script>
+  const items = document.querySelectorAll('.category li, .category h2');
+  items.forEach(el => el.classList.add('reveal'));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  items.forEach(el => observer.observe(el));
+</script>
 </body>
 </html>
