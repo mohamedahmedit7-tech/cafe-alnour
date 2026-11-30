@@ -335,3 +335,106 @@
   font-weight: 300;
   opacity: 0.8;
 }
+.lux-body {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  background: #14100d;
+  color: #f3e9dc;
+}
+
+.lux-hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    linear-gradient(rgba(15, 10, 6, 0.65), rgba(15, 10, 6, 0.8)),
+    url('images/hero.jpg') center / cover no-repeat;
+}
+
+.lux-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 28px;
+}
+
+.lux-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  color: #d4af37;
+}
+
+.lux-nav a {
+  color: #f3e9dc;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.lux-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 24px 60px;
+}
+
+.lux-eyebrow {
+  color: #d4af37;
+  letter-spacing: 4px;
+  font-size: 0.75rem;
+}
+
+.lux-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 10px 0 18px;
+}
+
+.lux-sub {
+  font-weight: 300;
+  opacity: 0.85;
+  margin-bottom: 34px;
+}
+
+.lux-btn {
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 14px 34px;
+  text-decoration: none;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  transition: background 0.3s, color 0.3s;
+}
+
+.lux-btn:hover {
+  background: #d4af37;
+  color: #14100d;
+}
+
+.lux-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 60px 28px;
+  text-align: center;
+}
+
+.lux-features h3 {
+  font-family: 'Playfair Display', serif;
+  color: #d4af37;
+  font-weight: 500;
+}
+
+.lux-features p {
+  font-weight: 300;
+  opacity: 0.8;
+}
